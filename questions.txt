@@ -1,0 +1,15 @@
+What does CPU stand for?|Central Processing Unit
+Which language is used for web development?|JavaScript
+What is the brain of a computer?|CPU
+Which language is used for AI?|Python
+What does RAM stand for?|Random Access Memory
+Which device is used to print documents?|Printer
+What is the full form of DBMS?|Database Management System
+Which language is used to manage databases?|SQL
+Which company developed Windows?|Microsoft
+What does HTML stand for?|Hypertext Markup Language
+Which number system uses 0 and 1?|Binary
+Which software is used to browse websites?|Browser
+What is the smallest unit of data?|Bit
+Which device stores data permanently?|Harddisk
+What does URL stand for?|Universal Resource Locator
