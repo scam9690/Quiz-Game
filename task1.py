@@ -1,6 +1,6 @@
 #A quiz game that reads questions from a file, asks them one by one, and shows your score at the end. It is small, fun to demo, and practises loops, conditions, functions and file reading.
 
-
+import sys
 def load_questions(path):
 	finalout={}
 	try:
@@ -16,7 +16,8 @@ def load_questions(path):
 				
 			return finalout
 	except FileNotFoundError:
-		return none
+		print('question file does not exits.')
+		return None
 
 			
 			
@@ -40,6 +41,8 @@ if __name__== "__main__":
 	all_ques=load_questions(path)
 	correct=0
 	incorrects=[]
+	if all_ques is None:
+		sys exit()
 	turns=int(input("Enter the number of turns, you want to play for: "))
 	total=turns
 	
